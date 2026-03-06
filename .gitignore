@@ -1,0 +1,11 @@
+# pipeline output
+data/
+logs/
+.snakemake/
+
+# python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store

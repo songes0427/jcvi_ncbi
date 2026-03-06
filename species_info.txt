@@ -1,0 +1,3 @@
+species	name	genome
+Convlutriloba macropyga	cmacro	GCF_964194025.1
+Symsagittifera roscoffensis	sroscoff	GCF_963678635.1
